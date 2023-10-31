@@ -1,6 +1,6 @@
 # Feature Implementations Coming
 
-## Messages with Websockets
+## Messages with WebSockets
    * Users should be able to view all messages in a channel.
    * Users should be able to create new messages.
    * Users should be able to update messages they sent.
