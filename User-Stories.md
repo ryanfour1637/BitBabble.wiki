@@ -1,6 +1,6 @@
 # BitBabble User Stories
 
-## Users
+## 0. Users
 
 ### Sign Up
 
