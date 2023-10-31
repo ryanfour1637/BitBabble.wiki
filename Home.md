@@ -1,7 +1,8 @@
 Welcome to the BitBabble wiki! Please find the following resources available to better understand this project:
 
-* User Stories
+* Database Schema
 * Future Implementations
+* User Stories
 * Wireframes
 
 Please view the project tab to see the current state of to-do's and items currently being worked on or tested. 
