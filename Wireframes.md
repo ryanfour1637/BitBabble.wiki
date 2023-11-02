@@ -22,6 +22,9 @@
 ## Create a Bytestream Modal
 ![image](https://github.com/ryanfour1637/BitBabble/assets/122642093/17f51a1a-25bb-4452-bcaa-3c742cecdea8)
 
+## Join a Bytestream
+![image](https://github.com/ryanfour1637/BitBabble/assets/122642093/6a8beec4-2726-45fc-aff6-2dfb5d5bfb39)
+
 ## Bytestream Details Modal plus update and delete
 ![image](https://github.com/ryanfour1637/BitBabble/assets/122642093/0999b787-d6d5-4eb3-b024-d7e0c22de8b4)
 
