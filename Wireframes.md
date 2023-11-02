@@ -16,6 +16,9 @@
 ## Create a Bytespace Modal
 ![image](https://github.com/ryanfour1637/BitBabble/assets/122642093/e31ff0ef-4d68-4a31-9e98-96faccfd0d7d)
 
+## Join a Bytespace
+![image](https://github.com/ryanfour1637/BitBabble/assets/122642093/33847658-03d0-4300-9081-78ef591d11bd)
+
 ## Bytespace Details Modal plus update and delete
 ![image](https://github.com/ryanfour1637/BitBabble/assets/122642093/3ef581f5-7ad1-463b-bd6b-2777a8ef23f2)
 
